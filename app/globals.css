@@ -1,0 +1,83 @@
+:root {
+  --ink: #332920;
+  --dark: #1f1813;
+  --beige: #efede7;
+  --line: #e4dfd8;
+  --muted: #6b5f55;
+  --accent: #c8a951;
+  --serif: var(--font-bodoni), Georgia, serif;
+  --sans: var(--font-manrope), system-ui, sans-serif;
+  --pad: clamp(20px, 6vw, 80px);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--sans); color: var(--ink); background: #fff; line-height: 1.5; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.12; }
+h2 { font-size: clamp(40px, 7vw, 88px); }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+button, input, select { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px var(--pad); background: var(--dark); color: #fff; }
+.logo { font-family: var(--serif); font-size: 24px; white-space: nowrap; }
+main { padding: 40px var(--pad) 64px; }
+h1 { font-size: clamp(32px, 4vw, 48px); }
+
+.pill { white-space: nowrap; }
+.logo { font-family: var(--serif); font-size: 24px; white-space: nowrap; }
+.top nav { display: flex; gap: 28px; margin-right: auto; font-weight: 500; }
+
+.pill {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 52px; padding: 0 28px; border-radius: 999px;
+  border: 1px solid transparent; background: none; font-weight: 600; cursor: pointer;
+}
+.pill-line { border-color: var(--ink); }
+
+.lead { margin: 8px 0 24px; color: var(--muted); }
+
+.lokasi { display: flex; flex-wrap: wrap; gap: 12px; }
+.lokasi button {
+  min-height: 52px; padding: 0 32px; cursor: pointer;
+  border: 1px solid var(--line); border-radius: 999px; background: #fff;
+}
+.lokasi button:hover { border-color: var(--ink); }
+.lokasi button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.status { margin: 20px 0 8px; color: var(--muted); }
+.grid { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 40px 24px; margin-top: 16px; }
+.card { width: 100%; text-align: left; background: none; border: 0; cursor: pointer; }
+.card .foto { position: relative; aspect-ratio: 4 / 5; border-radius: 24px; overflow: hidden; background: var(--beige); margin-bottom: 16px; }
+.card img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+.card:hover img { transform: scale(1.04); }
+.tanda { position: absolute; top: 14px; left: 14px; padding: 4px 12px; border-radius: 999px; background: #fff; font-size: 12px; font-weight: 600; }
+.tanpa-foto { display: grid; place-items: center; height: 100%; color: var(--muted); font-size: 14px; }
+.card h3 { font-size: 26px; margin-bottom: 8px; }
+.card p { color: var(--muted); font-size: 15px; }
+.card .harga { color: var(--ink); font-weight: 600; margin-top: 4px; }
+.more { display: flex; justify-content: center; margin-top: 56px; }
+main > .note { margin-top: 40px; color: var(--muted); }
+.sumber { margin: 0 0 24px; padding-left: 18px; font-size: 14px; }
+.sumber a { text-decoration: underline; }
+.note { font-size: 14px; color: var(--muted); }
+
+dialog { margin: auto; width: min(520px, calc(100% - 32px)); max-height: calc(100% - 32px); border: 0; border-radius: 24px; color: var(--ink); }
+dialog::backdrop { background: rgb(31 24 19 / .7); }
+dialog img { width: 100%; height: 240px; object-fit: cover; }
+.d-body { padding: 28px; }
+.d-body h3 { font-size: 32px; margin-bottom: 8px; }
+.d-body dl { display: grid; grid-template-columns: auto 1fr; gap: 8px 24px; margin: 24px 0; }
+.d-body dt { color: var(--muted); }
+.d-body dd { font-weight: 600; }
+.d-body .note { color: var(--muted); margin-bottom: 20px; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+.d-body .kredit { margin-bottom: 16px; font-size: 12px; }
+.kredit a { text-decoration: underline; }
+.peta { display: inline-block; font-size: 14px; text-decoration: underline; text-underline-offset: 3px; }
+li > .peta { margin-top: 8px; color: var(--muted); }
+li > .peta:hover { color: var(--ink); }
