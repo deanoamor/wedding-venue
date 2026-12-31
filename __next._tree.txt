@@ -1,0 +1,5 @@
+:HL["/wedding-venue/_next/static/chunks/299wwqrf9hs5y.css","style"]
+:HL["/wedding-venue/_next/static/media/4fbb1e6a56814416-s.p.1koerdeb59r4g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/wedding-venue/_next/static/media/8ee119effb1ee36b-s.p.0yefq44ilixfd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"FOds1W2dpQoRvJbFKyo1u","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
